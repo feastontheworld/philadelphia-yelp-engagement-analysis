@@ -1,0 +1,5 @@
+*.json
+*.db
+*.duckdb
+.DS_Store
+outputs/user_retention.csv
